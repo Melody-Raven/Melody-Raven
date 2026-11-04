@@ -5,7 +5,7 @@
   <h1>🎉 W E L C O M E &nbsp&nbsp | &nbsp&nbsp 欢 迎 🎉</h1>
   <p><b>
     这里是 <a href = "https://github.com/Melody-Raven">Anym0re</a> 🎃 I am a Full Stack Developer<br>
-    ♻️ 2026 ©️ Nebulamist ♻️
+    ♻️ 2026 ©️ NeoOrigin ♻️
   </b></p>
 
 <img width="200%" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/hr.gif" />
@@ -20,7 +20,7 @@
 
 ## 🕒 Time: UTC +8
 
-- **🌮 You can call me LivelyXuan,Raven，Anym0re or LivelyNick
+- **🌮 You can call me LivelyXuan,Raven，Anym0re or 骁亦
 
 
 
@@ -50,8 +50,7 @@
 
 - 🔥 I am just an amateur enthusiast in the field of coding.
 - 🍰 **Hoping that one day I can be an excellent coder!**
-- 💬 I can speak Chinese，English
-- > 🏹 ***"Every cloud has a silver lining."***
+- 💬 I can speak Chinese
 
 <div align="center">
  
