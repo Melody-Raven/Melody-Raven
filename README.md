@@ -44,10 +44,6 @@
   - 8.DiscordRPC
 
 
-- 🤝 Joined Team:
-  [Nebulamist](https://git.furstar.uno/nebulamist)
-
-
 - 🔥 I am just an amateur enthusiast in the field of coding.
 - 🍰 **Hoping that one day I can be an excellent coder!**
 - 💬 I can speak Chinese
