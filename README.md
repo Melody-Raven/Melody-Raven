@@ -4,7 +4,7 @@
 
   <h1>🎉 W E L C O M E &nbsp&nbsp | &nbsp&nbsp 欢 迎 🎉</h1>
   <p><b>
-    这里是 <a href = "https://github.com/Melody-Raven">Anym0re</a> 🎃 I am a Full Stack Developer<br>
+    这里是 <a href = "https://github.com/Melody-Raven">Anym0r2</a> 🎃 I am a Full Stack Developer<br>
     ♻️ 2026 ©️ NeoOrigin ♻️
   </b></p>
 
@@ -20,7 +20,7 @@
 
 ## 🕒 Time: UTC +8
 
-- **🌮 You can call me LivelyXuan,Raven，Anym0re or 骁亦
+- **🌮 You can call me LivelyXuan,Raven，Anym0r2 or 骁亦
 
 
 
