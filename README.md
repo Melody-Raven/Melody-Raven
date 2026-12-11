@@ -14,17 +14,17 @@
 
 ---
 
-### 🙋‍♂️ About Me
+### About Me
 
-- 🎮 You can call me **LivelyXuan**, **Raven**, **Anym0r2**, or **骁亦**
-- 🧑‍💻 I'm a **Full Stack Developer** — an enthusiastic amateur in the coding world
-- 🏢 Working with **Opao / Anym0r2tEam**
-- 🌍 Based in Chongqing · UTC+8
-- 🍃 Hoping that one day I can become an excellent coder!
+-  You can call me **LivelyXuan**, **Raven**, **Anym0r2**, or **骁亦**
+-  I'm a **Full Stack Developer** — an enthusiastic amateur in the coding world
+-  Working with **OpaoTeam / Anym0r2tEam**
+-  Based in Chongqing · UTC+8
+-  Hoping that one day I can become an excellent coder!
 
 ---
 
-### 🚀 Tech Stack
+###  Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
@@ -43,7 +43,7 @@
 
 ---
 
-### 🏗️ Currently Learning
+###  Currently Learning
 
 ```text
 C# · Python · C++ · Java · PHP · Vue · React · Go
@@ -51,7 +51,7 @@ C# · Python · C++ · Java · PHP · Vue · React · Go
 
 ---
 
-### 📌 Featured Project
+###  Featured Project
 
 <p align="left">
   <a href="https://github.com/dnSpyCE/dnSpyCE">
@@ -65,7 +65,7 @@ C# · Python · C++ · Java · PHP · Vue · React · Go
 
 
 
-### 📫 Connect With Me
+###  Connect With Me
 
 <p align="left">
   <a href="https://Opao.Today" target="_blank">
