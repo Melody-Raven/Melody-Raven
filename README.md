@@ -55,7 +55,7 @@ C# · Python · C++ · Java · PHP · Vue · React · Go
 
 <p align="left">
   <a href="https://github.com/dnSpyCE/dnSpyCE">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dnSpyCE&repo=dnSpyCE&theme=tokyonight)" alt="dnSpyCE"/>
+    <img src="https://avatars.githubusercontent.com/u/361893648?s=60&v=4" alt="dnSpyCE"/>
   </a>
 </p>
 
