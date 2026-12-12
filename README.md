@@ -37,17 +37,7 @@
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
 </p>
 
-**🔧 Familiar NuGet / Libraries:**
 
-`Exiled` · `MySql.Data` · `LabAPI` · `CounterStrikeSharp` · `Newtonsoft.Json` · `Newtonsoft.Json.Bson` · `EPPlus` · `DiscordRPC`
-
----
-
-###  Tech stack
-
-```text
-C# · Python · C++ · Java · PHP · Vue · React · Go
-```
 
 ---
 
