@@ -1,4 +1,5 @@
 <h1 align="center">Hi there, I'm Raven 👋</h1>
+<h2 align="center">I'm a 16-year-old self-taught developer and reverse engineer from Poland. Primarily interested in reverse engineering, code obfuscation, low-level .NET programming</h3>
 <h3 align="center">A Full Stack Developer from Chongqing, China 🇨🇳</h3>
 
 <p align="center">
