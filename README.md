@@ -60,7 +60,7 @@
 
 <p align="left">
   <a href="https://raven1337.cv/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-Opao.Today-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Website-Raven1337.CV-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://qm.qq.com/q/TwIiSK9qIo" target="_blank">
     <img src="https://img.shields.io/badge/QQ%20Group-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" />
