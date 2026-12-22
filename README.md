@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Raven 👋</h1>
 <h2 align="center">I'm a 16-year-old self-taught developer and reverse engineer from China. Primarily interested in reverse engineering, code obfuscation, low-level .NET programming</h3>
-<h3 align="center">A Full Stack Developer from Chongqing, China 🇨🇳</h3>
+<h3 align="center">A Full Stack Developer / Reverse Engineer from Chongqing, China 🇨🇳</h3>
 
 <p align="center">
   <img src="https://testr2china.neoorigin.cn/img/710445c47638f86cecc8f32b42dd21fc.jpg" alt="Raven" width="200" style="border-radius: 50%;" />
@@ -18,10 +18,10 @@
 ### About Me
 
 -  You can call me **LivelyXuan**, **Raven**, **Anym0r2**, or **骁亦**
--  I'm a **Full Stack Developer** — an enthusiastic amateur in the coding world
+-  I'm a **Full Stack Developer** / **Reverse Engineer** — Really like this field
 -  Working with **OpaoTeam / Anym0r2tEam**
 -  Based in Chongqing · UTC+8
--  Hoping that one day I can become an excellent coder!
+-  I hope that one day I can become an outstanding person
 
 ---
 
